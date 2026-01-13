@@ -1,0 +1,22 @@
+# Universal Clipboard Desktop Client - Requirements
+
+# Clipboard access
+pyperclip>=1.8.2
+
+# WebSocket client
+python-socketio[client]>=5.10.0
+
+# Encryption
+cryptography>=41.0.0
+
+# System tray icon
+pystray>=0.19.5
+Pillow>=10.3.0
+
+# HTTP requests
+requests>=2.31.0
+
+# Platform-specific dependencies (installed automatically):
+# - Linux: python3-tk, python3-dev, xclip or xsel
+# - Windows: No additional deps needed
+# - macOS: No additional deps needed
